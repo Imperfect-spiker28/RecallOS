@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recallos"
+version = "0.1.0"
+description = "Zero-dependency local document ingestion, ranked retrieval, and exact source citation engine."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Anwin C M", email = "Anwincm8@gmail.com"}]
+dependencies = []
+
+[project.scripts]
+recallos = "recallos.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
